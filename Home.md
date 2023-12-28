@@ -20,9 +20,29 @@ The messages that will be sent are:
  
 # Hardware & Wiring
 
+## Raspberry Pi Pico W
 ![Raspberry-Pi-Pico-W-Pinout_1](https://github.com/chrisprincenl/PI-Pico-W---Plant-moisture-monitor/assets/79904398/4c45df1b-81c2-4068-b440-2545871bd21d)
 
+## Capacitive Soil Moisture Sensor
+The soil moisture sensor (https://www.dfrobot.com/product-1385.html) measures soil mositure levels by capacitive sensing rather than resistive sensing like other sensors on the market. It is made of corrosion resistant material which gives it an excellent service life. 
+Insert it in to the soil around the plant. 
+This module includes an on-board voltage regulator which gives it an operating voltage range of 3.3 ~ 5.5V. It is
+perfect for low-voltage MCUs, both 3.3V and 5V. For compatibility with a Raspberry Pi it will need an ADC converter.
 
+(https://www.dfrobot.com/product-1385.html)
+Capacitive Soil Moisture Sensor (https://www.dfrobot.com/product-1385.html)
+Specification
+Operating Voltage: 3.3 ~ 5.5 VDC Output Voltage: 0 ~ 3.0VDC Operating Current: 5mA Interface: PH2.0-3P
+Dimensions: 3.86 x 0.905 inches (L x W) Weight: 15g
+
+![image](https://github.com/chrisprincenl/PI-Pico-W---Plant-moisture-monitor/assets/79904398/cd86ec45-ed19-4cc5-869a-d073a07af006)
+
+
+
+
+# Tools
+## Thonny IDE
+https://thonny.org
 
 # References
 https://how2electronics.com/capacitive-soil-moisture-sensor-with-raspberry-pi-pico/#

@@ -98,6 +98,9 @@ Install Thonny on your laptop and use a usb cable to connect to the Raspberry Pi
 Before we can use MQTT, we first need to install the MQTT module for MicroPython. With this module, we can publish and subscribe to messages via a broker. Open Thonny and click on Tools >> Manage Packages. Then search for and install umqtt.simple (see [MQTT MicroPython](https://www.tomshardware.com/how-to/send-and-receive-data-raspberry-pi-pico-w-mqtt).
 
 
+# Trouble shooting
+* umqtt.simple install fails 
+Whilst installing in Thommy the simple MQTT package it had an error. The reason was that the Thommy application was an old version. Upgrading Tommy to the latest version fixed the problem. 
 
 
 # References

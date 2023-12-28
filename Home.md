@@ -99,7 +99,7 @@ Before we can use MQTT, we first need to install the MQTT module for MicroPython
 
 
 # Trouble shooting
-* umqtt.simple install fails 
+* **umqtt.simple install fails** - 
 Whilst installing in Thonny IDE the simple MQTT package it had an error. The reason was that the Thonny application on the laptop was an old version. Upgrading Thonny to the latest version fixed the problem. 
 
 

@@ -53,5 +53,17 @@ Dimensions: 3.86 x 0.905 inches (L x W) Weight: 15g
 ## Thonny IDE
 https://thonny.org
 
+# Setup and Install 
+## Preparations
+Install Thonny on your laptop and use a usb cable to connect to the Raspberry Pi Pico W. Make sure the cable is a data cable as there are many cables around that are only used for powering / charging battery packs which do not have the data wires in its usb cable.
+  
+## Wiring
+* Connect the sensor to the Pico
+* Connect the Pico to the laptop and start Thonny
+
+## Coding 
+
+
+
 # References
 https://how2electronics.com/capacitive-soil-moisture-sensor-with-raspberry-pi-pico/#

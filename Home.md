@@ -62,6 +62,32 @@ Install Thonny on your laptop and use a usb cable to connect to the Raspberry Pi
 * Connect the Pico to the laptop and start Thonny
 
 ## 3) Coding 
+### - First test the sensor and calibrate 
+# import required modules
+from machine import ADC, Pin, I2C
+import utime
+ 
+# use variables instead of numbers:
+soil = ADC(Pin(26)) # Soil moisture PIN reference
+ 
+#Calibraton values
+min_value=11000 # 41770 was my measure in dry / outside the pot measurement
+max_value=42000 # 10882 was measure in water
+ 
+readDelay = 0.5 # delay between readings
+ 
+
+while True:
+    # read moisture value and convert to percentage into the calibration range
+    measure = soil.read_u16()
+    moisture = 100-((measure-min_value)*100/(max_value-min_value)) 
+    # print values
+    print("moisture: " + "%.2f" % moisture +"% (adc: "+str(measure)+")")
+    
+    utime.sleep(readDelay) # set a delay between readings
+    
+
+
 
 
 

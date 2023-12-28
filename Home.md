@@ -12,6 +12,13 @@ This project exposes the following area's of learnings:
 * MQTT messaging (PubSub - Publish the measurements onto a public - free - hub such that I can subscribe to it with my laptop, a phone app or a homekit device using homebridge) 
 * and more
 
+## Functionality
+The key functionality is:
+* Calibrate the sensor
+* Manual measure
+* Select alert levels per plant (this is the 'knowledge'. formula's and will require pot size, type of earth, type of plant, size of the plant, temperature, light levels etc)
+
+
 ## Messages
 The messages that will be sent are:
 * All messages have (1) date (2) time (3) which source/sensor it comes from 

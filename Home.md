@@ -66,4 +66,5 @@ Install Thonny on your laptop and use a usb cable to connect to the Raspberry Pi
 
 
 # References
-https://how2electronics.com/capacitive-soil-moisture-sensor-with-raspberry-pi-pico/#
+1) https://how2electronics.com/capacitive-soil-moisture-sensor-with-raspberry-pi-pico/#
+2) https://how2electronics.com/iot-soil-moisture-monitor-with-raspberry-pi-pico-w-blynk/

@@ -80,15 +80,19 @@ Install Thonny on your laptop and use a usb cable to connect to the Raspberry Pi
 `while True:`
     `# read moisture value and convert to percentage into the calibration range`
     `measure = soil.read_u16()`
-    `moisture = 100-((measure-min_value)*100/(max_value-min_value)) `
+    `measure_adjusted=measure`
+    `if measure > max_value:`
+        `measure_adjusted=max_value    `
+    `if measure < min_value:`
+        `measure_adjusted=min_value`
+    
+    `moisture = 100-((measure_adjusted-min_value)*100/(max_value-min_value))`
+    
     `# print values`
-    `print("moisture: " + "%.2f" % moisture +"% (adc: "+str(measure)+")")`
+    `print("moisture: " + "%.0f" % moisture +"% (adc: "+str(measure_adjusted)+")")`
     
     `utime.sleep(readDelay) # set a delay between readings`
     
-
-
-
 
 
 # References

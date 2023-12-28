@@ -107,5 +107,6 @@ Whilst installing in Thonny IDE the simple MQTT package it had an error. The rea
 1) Sensor - https://how2electronics.com/capacitive-soil-moisture-sensor-with-raspberry-pi-pico/#
 2) Sensor - other example - https://how2electronics.com/iot-soil-moisture-monitor-with-raspberry-pi-pico-w-blynk/
 3) MQTT - https://www.tomshardware.com/how-to/send-and-receive-data-raspberry-pi-pico-w-mqtt
+4) UMQTT simple - https://randomnerdtutorials.com/micropython-mqtt-esp32-esp8266/
 
 

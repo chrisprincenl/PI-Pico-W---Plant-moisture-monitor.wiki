@@ -99,3 +99,5 @@ Install Thonny on your laptop and use a usb cable to connect to the Raspberry Pi
 1) Sensor - https://how2electronics.com/capacitive-soil-moisture-sensor-with-raspberry-pi-pico/#
 2) Sensor - other example - https://how2electronics.com/iot-soil-moisture-monitor-with-raspberry-pi-pico-w-blynk/
 3) MQTT - https://www.tomshardware.com/how-to/send-and-receive-data-raspberry-pi-pico-w-mqtt
+
+

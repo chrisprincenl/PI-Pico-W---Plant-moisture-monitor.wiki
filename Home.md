@@ -93,6 +93,7 @@ Install Thonny on your laptop and use a usb cable to connect to the Raspberry Pi
     
     `utime.sleep(readDelay) # set a delay between readings`
     
+### -Add MQTT Publishing using HiveMQ
 
 
 # References

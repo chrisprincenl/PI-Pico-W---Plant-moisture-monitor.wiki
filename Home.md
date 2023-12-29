@@ -111,6 +111,8 @@ Whilst installing in Thonny IDE the simple MQTT package it had an error. The rea
 4) UMQTT simple - https://randomnerdtutorials.com/micropython-mqtt-esp32-esp8266/
 5) Examples MQTT Connect - https://github.com/emqx/MQTT-Client-Examples/tree/master/mqtt-client-Micropython
 6) Homebridge - https://www.instructables.com/Magic-MQTT-Button-for-HomeKit-Homebridge/#step1
+7) Homebridge - https://github.com/arachnetech/homebridge-mqttthing/blob/master/docs/Configuration.md
+
 
 
 

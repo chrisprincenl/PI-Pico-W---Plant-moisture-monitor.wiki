@@ -17,7 +17,8 @@ The key functionality is:
 * Calibrate the sensor
 * Manual measure
 * Select alert levels per plant (this is the 'knowledge'. formula's and will require pot size, type of earth, type of plant, size of the plant, temperature, light levels etc)
-
+* Use homebridge - access plat information on homekit
+* plantfood - a button and day counter when plantfood was provided
 
 ## Messages
 The messages that will be sent are:

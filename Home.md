@@ -20,6 +20,10 @@ The key functionality is:
 * Manual measure - a button is added to the Pi Pico enclosure to start the Pico and will do an additional ad-hoc measure. A multi color led is added to each sensor which flashes green when it starts and turns green when wifi is connected. If there is a problem with wifi or with the connection to the MQTT broker, it will turn red.
 * Resent measures and their dates&times. So keep measurements for a month. https://electrocredible.com/rpi-pico-save-data-permanently-flash-micropython/
 * Select alert levels per plant (this is the 'knowledge'. formula's and will require pot size, type of earth, type of plant, size of the plant, temperature, light levels etc)
+* Analyse:
+- Given too much water (can be determined from historical usage and type of plant)
+- Plant is in need of watering 
+- When water was given (when the moisture level goes up, it means it was watered). 
 * versions - each message will include a software version and a hardware version. This is for future use in case the product evolves, and can make the device backwards compatible. 
 * Use homebridge - access plat information on homekit
 * plantfood - a button and day counter when plantfood was provided

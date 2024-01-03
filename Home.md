@@ -5,7 +5,7 @@ This project monitors the moisture levels of the soil a (house) plant using a PI
 
 ## Background
 This project exposes the following area's of learnings:
-* Hardware - Raspberry Pi Pico W which has WiFi to enable sending regular measurements. Use its build-in temperature measure sensor. And how to store data (measurements) as persistent data such that it is kept when the power is disconnected for a short while. The way to minimise power usage, an Adafruit TPL5110 Low Power Timer Breakout 
+* Hardware - Raspberry Pi Pico W which has WiFi to enable sending regular measurements. Use its build-in temperature measure sensor. And how to store data (measurements) as persistent data such that it is kept when the power is disconnected for a short while. The way to minimise power usage, an Adafruit TPL5110 Low Power Timer Breakout is used.
 * Capacitive soil Sensor to sense the level of moist in the plant pot
 * Thonny IDE (Interactive Development Environment) on my laptop to deploy the software onto the PI Pico
 * MicroPython language and libraries 
@@ -14,9 +14,11 @@ This project exposes the following area's of learnings:
 
 ## Functionality
 The key functionality is:
-* Calibrate the sensor
-* Manual measure
+* Calibrate the sensor - a button is added to the sensor and also a multi colour LED. When the button is pressed, that sensor then will take the maximum and minimum measure for a duration of 5 seconds and will use that as 0% and 100%. During these 5 seconds, the sensor needs to be put into a grass of water and be outside of the soil fully dry. If the delta is large enough, the LED will be green, if the measurement doesn't show enough difference in value's the sensor isn't activated and will turn red.  
+* Multiple moisture sensors (max 3) can be connected and once connected, they only get activated after a successful calibration. 
+* Manual measure - a button is added to the Pi Pico enclosure to start the Pico and will do an additional ad-hoc measure. A multi color led is added to each sensor which flashes green when it starts and turns green when wifi is connected. If there is a problem with wifi or with the connection to the MQTT broker, it will turn red.  
 * Select alert levels per plant (this is the 'knowledge'. formula's and will require pot size, type of earth, type of plant, size of the plant, temperature, light levels etc)
+* versions - each message will include a software version and a hardware version. This is for future use in case the product evolves, and can make the device backwards compatible. 
 * Use homebridge - access plat information on homekit
 * plantfood - a button and day counter when plantfood was provided
 
@@ -25,6 +27,8 @@ The messages that will be sent are:
 * All messages have (1) date (2) time (3) which source/sensor it comes from 
 * Battery low
 * Plant moisture level (0 - dry 1 - Low 2 - Medium 3 - High) or percentage?
+* Message - date/time/temp/percentage moisture/Problem. Example: 20240118/13:20/+06/100/0
+In this example, the measurement was taken on 18 Jan 2024 at 20 min past 1 in the afternoon. The temperature was +6 degrees Celsius and moisture level was 100 percent. The sensor concludes a 0, which means all ok. (4 is warning, 5 battery low, 8 is dry, 9 is too wet for too long).
  
 # Hardware & Wiring
 

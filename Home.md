@@ -17,8 +17,7 @@ The key functionality is:
 * Calibrate the sensor - a button is added to the sensor and also a multi colour LED. When the button is pressed, that sensor then will take the maximum and minimum measure for a duration of 5 seconds and will use that as 0% and 100%. During these 5 seconds, the sensor needs to be put into a grass of water and be outside of the soil fully dry. If the delta is large enough, the LED will be green, if the measurement doesn't show enough difference in value's the sensor isn't activated and will turn red.  
 * Multiple moisture sensors (max 3) can be connected and once connected, they only get activated after a successful calibration. 
 * Manual measure - a button is added to the Pi Pico enclosure to start the Pico and will do an additional ad-hoc measure. A multi color led is added to each sensor which flashes green when it starts and turns green when wifi is connected. If there is a problem with wifi or with the connection to the MQTT broker, it will turn red.
-* Resent measures and their dates&times. So keep measurements for a month. https://www.instructables.com/Data-Logging-With-Raspberry-Pi-Pico/?amp_page=true
-https://electrocredible.com/rpi-pico-save-data-permanently-flash-micropython/
+* Resent measures and their dates&times. So keep measurements for a month.
 * Select alert levels per plant (this is the 'knowledge'. formula's and will require pot size, type of earth, type of plant, size of the plant, temperature, light levels etc)
 * versions - each message will include a software version and a hardware version. This is for future use in case the product evolves, and can make the device backwards compatible. 
 * Use homebridge - access plat information on homekit

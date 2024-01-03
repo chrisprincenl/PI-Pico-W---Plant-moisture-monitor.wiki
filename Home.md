@@ -128,7 +128,7 @@ Whilst installing in Thonny IDE the simple MQTT package it had an error. The rea
 8) video homebridge example - https://youtu.be/xlB1Js3Wmus?si=ouxNLGfudgIYg8w-
 9) Save data permanently on PI Pico - https://electrocredible.com/rpi-pico-save-data-permanently-flash-micropython/
 10) Raspberry Pi Pico W Temperature Data Logger - https://electrocredible.com/raspberry-pi-pico-w-data-logger-temperature-micropython/#google_vignette
-
+11) Plants and watering them - https://www.123planten.nl/verzorging/water-geven
 
 
 

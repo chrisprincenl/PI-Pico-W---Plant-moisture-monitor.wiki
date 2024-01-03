@@ -119,6 +119,8 @@ Whilst installing in Thonny IDE the simple MQTT package it had an error. The rea
 6) Homebridge - https://www.instructables.com/Magic-MQTT-Button-for-HomeKit-Homebridge/#step1
 7) Homebridge - https://github.com/arachnetech/homebridge-mqttthing/blob/master/docs/Configuration.md
 8) video homebridge example - https://youtu.be/xlB1Js3Wmus?si=ouxNLGfudgIYg8w-
+9) Save data permanently on PI Pico - https://electrocredible.com/rpi-pico-save-data-permanently-flash-micropython/
+
 
 
 

@@ -5,7 +5,7 @@ This project monitors the moisture levels of the soil a (house) plant using a PI
 
 ## Background
 This project exposes the following area's of learnings:
-* Hardware - Raspberry Pi Pico W which has WiFi to enable sending regular measurements 
+* Hardware - Raspberry Pi Pico W which has WiFi to enable sending regular measurements. Use its build-in temperature measure sensor. And how to store data (measurements) as persistent data such that it is kept when the power is disconnected for a short while. The way to minimise power usage, an Adafruit TPL5111 Low Power Timer Breakout 
 * Capacitive soil Sensor to sense the level of moist in the plant pot
 * Thonny IDE (Interactive Development Environment) on my laptop to deploy the software onto the PI Pico
 * MicroPython language and libraries 

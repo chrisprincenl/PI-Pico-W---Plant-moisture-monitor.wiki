@@ -114,7 +114,8 @@ After calibration the max and min values need to be stored so that they can be u
 This section explains the watering requirements for each plant and the logic for the sensor to determine whether it needs water or not (yet). 
 
 ## Philodendron monstera
-During the summer months the Philodendron monstera requires watering when the soil starts to dry out. During the winter the the soil needs to be a week dry before the plant requires watering. 
+During the summer months the Philodendron monstera requires watering when the soil starts to dry out. During the winter the the soil needs to be a week dry before the plant requires watering. Roughly in summer once in the 3 weeks, and in winter once in the 6 weeks. 
+Info: Logic, determine whether summer or winter, then determine last time it was watered. if the soil is more than a week dry, it needs watering. 
 
 # Trouble shooting
 * **umqtt.simple install fails** - 

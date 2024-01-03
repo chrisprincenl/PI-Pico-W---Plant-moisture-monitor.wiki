@@ -110,7 +110,11 @@ Before we can use MQTT, we first need to install the MQTT module for MicroPython
 After calibration the max and min values need to be stored so that they can be used again when the Pi Pico is powered of and on again. Also the Pico will keep measurements so that analysis can be done on the day (ie how much water does the plant use and how much did it get over a period. Also the temperatures can be kept and determine whether the plant is always in a warm or cold area. In this code example (called StoreData) the calibration is taken and then stored on the Pico. The code will first look whether there was already a calibration done, and then use that, and if there wasn't a calibration done, it will calibrate and store the min and max values. 
 
     
+# Plant information 
+This section explains the watering requirements for each plant and the logic for the sensor to determine whether it needs water or not (yet). 
 
+## Philodendron monstera
+During the summer months the Philodendron monstera requires watering when the soil starts to dry out. During the winter the the soil needs to be a week dry before the plant requires watering. 
 
 # Trouble shooting
 * **umqtt.simple install fails** - 

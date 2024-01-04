@@ -70,27 +70,38 @@ Install Thonny on your laptop and use a usb cable to connect to the Raspberry Pi
 * Connect the Pico to the laptop and start Thonny
 
 ## 3) Coding 
-### - First test the sensor and calibrate 
+### 1) First test the sensor and calibrate 
 
-See the MoistureSensor example programme 
-    
+To read the sensor and to determine the percentage of the soil moisture, this example programme reads it and then calibrates. 
+ 
+See the **MoistureSensor example** programme 
+
+
 ### 2) MQTT Publishing messages using HiveMQ
 
 To send measurements, MQTT is chosen as it allows for PubSub (Publish and Subscribe) and basically makes it easier use for this kind of purpose. Before we can use MQTT, we first need to install the MQTT module for MicroPython. With this module, we can publish and subscribe to messages via a broker. Open Thonny and click on Tools >> Manage Packages. Then search for and install umqtt.simple (see [MQTT MicroPython](https://www.tomshardware.com/how-to/send-and-receive-data-raspberry-pi-pico-w-mqtt)). Any MQTT broker can be used, but for this example HiveMQ is chosen as it has a free test service. 
 
-See the MQTT_example programme, which publishes values to an MQTT broker.   
+See the **MQTT_example** programme, which publishes values to an MQTT broker.   
 
 
 ### 3) Store data permanently on Pi Pico 
 
 After calibration the max and min values need to be stored so that they can be used again when the Pi Pico is powered of and on again. Also the Pico will keep measurements so that analysis can be done on the day (ie how much water does the plant use and how much did it get over a period. Also the temperatures can be kept and determine whether the plant is always in a warm or cold area. In this code example (called StoreData) the calibration is taken and then stored on the Pico. The code will first look whether there was already a calibration done, and then use that, and if there wasn't a calibration done, it will calibrate and store the min and max values. 
 
-See the StoreData_example programme, which writes two values (JSON format) to a file on the PI Pico.
+See the **StoreData_example** programme, which writes two values (JSON format) to a file on the PI Pico.
 
 ### 4) Battery level measurement
+
 In case the Pi Pico is powered from battery, the device needs to figure out whether the battery level is low such that it can still send out a message to warn that it needs battery replacement. In this code example it will first figure out whether the Pi Pico is powered by battery (VSYS or VBUS). Then if it is powered by battery (=VSYS), then determine whether the battery is low or not. Typically a low battery threshold is 2.8V). In the references section you'll find websites used as references to build this code example. In the PI Pico datasheet (see reference section) it mentions battery operation and recommended operating conditions (VSYS Min 1.8V, VSYS Max 5.5V and VBUS 5V ± 10%). As the VSYS can not be easily read in a PI Pico W (see explanation in trouble shooting and example code), the current code example only detects whether the device is powered by battery or not. Battery level is for a future improvement.   
 
-See the **BatteryCheck_example** programme, which will flash the internal Pico led and detect whether it is powered by battery.    
+See the **BatteryCheck_example** programme, which will flash the internal Pico led and detect whether it is powered by battery. 
+
+### 5) Store measurements
+
+To enable plant/soil moisture levels and determining whether the plant needs watering (or has been given too much water), the measurements need to be stored. As the PI Pico W has persistent storage, but is limited, this example programme reads measurements and will store them in JSON format. When the PI is powered up, it will then first read what it has available. If there isn't any data, it will create the data. Also it will manage the amount of data to ensure that the device doesn't get out of storage.
+
+See the **StoreMeasurements_example** programme
+    
     
 # Plant information 
 This section explains the watering requirements for each plant and the logic for the sensor to determine whether it needs water or not (yet). 

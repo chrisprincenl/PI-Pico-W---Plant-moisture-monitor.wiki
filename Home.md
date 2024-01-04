@@ -105,18 +105,19 @@ Install Thonny on your laptop and use a usb cable to connect to the Raspberry Pi
 
 Before we can use MQTT, we first need to install the MQTT module for MicroPython. With this module, we can publish and subscribe to messages via a broker. Open Thonny and click on Tools >> Manage Packages. Then search for and install umqtt.simple (see [MQTT MicroPython](https://www.tomshardware.com/how-to/send-and-receive-data-raspberry-pi-pico-w-mqtt)).
 
-See the MQTT example programme, which values to an MQTT broker. In that example, a free broker (HiveMQ) is used as a test platform.    
+See the MQTT_example programme, which values to an MQTT broker. In that example, a free broker (HiveMQ) is used as a test platform.    
 
 
 ### 3) Store data permanently on Pi Pico 
 
 After calibration the max and min values need to be stored so that they can be used again when the Pi Pico is powered of and on again. Also the Pico will keep measurements so that analysis can be done on the day (ie how much water does the plant use and how much did it get over a period. Also the temperatures can be kept and determine whether the plant is always in a warm or cold area. In this code example (called StoreData) the calibration is taken and then stored on the Pico. The code will first look whether there was already a calibration done, and then use that, and if there wasn't a calibration done, it will calibrate and store the min and max values. 
-See the StoreData example programme, which writes two values (JSON format) to a file on the PI Pico.
+
+See the StoreData_example programme, which writes two values (JSON format) to a file on the PI Pico.
 
 ### 4) Battery level measurement
 In case the Pi Pico is powered from battery, the device needs to figure out whether the battery level is low such that it can still send out a message to warn that it needs battery replacement. In this code example it will first figure out whether the Pi Pico is powered by battery (VSYS or VBUS). Then if it is powered by battery (=VSYS), then determine whether the battery is low or not. Typically a low battery threshold is 3.25v). In the references section you'll find websites used as references to build this code example.
 
-See the Battery_check example programme, which will flash the internal Pico led in case the battery is low.    
+See the Battery_check_example programme, which will flash the internal Pico led in case the battery is low.    
     
 # Plant information 
 This section explains the watering requirements for each plant and the logic for the sensor to determine whether it needs water or not (yet). 

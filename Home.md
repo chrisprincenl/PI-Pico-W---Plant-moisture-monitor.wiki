@@ -104,6 +104,7 @@ Install Thonny on your laptop and use a usb cable to connect to the Raspberry Pi
 ### 2)Add MQTT Publishing using HiveMQ
 
 Before we can use MQTT, we first need to install the MQTT module for MicroPython. With this module, we can publish and subscribe to messages via a broker. Open Thonny and click on Tools >> Manage Packages. Then search for and install umqtt.simple (see [MQTT MicroPython](https://www.tomshardware.com/how-to/send-and-receive-data-raspberry-pi-pico-w-mqtt)).
+
 See the MQTT example programme, which values to an MQTT broker. In that example, a free broker (HiveMQ) is used as a test platform.    
 
 

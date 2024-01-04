@@ -129,6 +129,8 @@ Info: Logic, determine whether summer or winter, then determine last time it was
 # Trouble shooting
 * **umqtt.simple install fails** - 
 Whilst installing in Thonny IDE the simple MQTT package it had an error. The reason was that the Thonny application on the laptop was an old version. Upgrading Thonny to the latest version fixed the problem. 
+* Measuring battery level VSYS not working when network module is imported
+As described in [VSYS](https://forum.core-electronics.com.au/t/pico-w-measuring-vsys/15158) there is a problem using ADC(3) / GPIO29 to read VSYS on the Pico W and still have WiFi working. The resolution is to check VSYS before importing the network library. The pin definitions must be reset when the library loads. This works ok.
 
 
 # References

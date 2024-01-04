@@ -52,6 +52,10 @@ Dimensions: 3.86 x 0.905 inches (L x W) Weight: 15g
 
 ![image](https://github.com/chrisprincenl/PI-Pico-W---Plant-moisture-monitor/assets/79904398/cd86ec45-ed19-4cc5-869a-d073a07af006)
 
+Power breaker
+
+[Adafruit](https://learn.adafruit.com/adafruit-tpl5110-power-timer-breakout?view=all)
+
 ## Wiring
 ![image](https://github.com/chrisprincenl/PI-Pico-W---Plant-moisture-monitor/assets/79904398/bb3b4a9e-e97a-4240-a2ce-8fdb538e0f9a)
 

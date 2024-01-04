@@ -115,9 +115,9 @@ After calibration the max and min values need to be stored so that they can be u
 See the StoreData_example programme, which writes two values (JSON format) to a file on the PI Pico.
 
 ### 4) Battery level measurement
-In case the Pi Pico is powered from battery, the device needs to figure out whether the battery level is low such that it can still send out a message to warn that it needs battery replacement. In this code example it will first figure out whether the Pi Pico is powered by battery (VSYS or VBUS). Then if it is powered by battery (=VSYS), then determine whether the battery is low or not. Typically a low battery threshold is 3.25v). In the references section you'll find websites used as references to build this code example.
+In case the Pi Pico is powered from battery, the device needs to figure out whether the battery level is low such that it can still send out a message to warn that it needs battery replacement. In this code example it will first figure out whether the Pi Pico is powered by battery (VSYS or VBUS). Then if it is powered by battery (=VSYS), then determine whether the battery is low or not. Typically a low battery threshold is 3.25v). In the references section you'll find websites used as references to build this code example. In the PI Pico datasheet (see reference section) it mentions battery operation and recommended operating conditions (VSYS Min 1.8V, VSYS Max 5.5V and VBUS 5V ± 10%).  
 
-See the BatteryCheck_example programme, which will flash the internal Pico led in case the battery is low.    
+See the **BatteryCheck_example** programme, which will flash the internal Pico led in case the battery is low.    
     
 # Plant information 
 This section explains the watering requirements for each plant and the logic for the sensor to determine whether it needs water or not (yet). 

@@ -101,11 +101,11 @@ Install Thonny on your laptop and use a usb cable to connect to the Raspberry Pi
     
     `utime.sleep(readDelay) # set a delay between readings`
     
-### 2)Add MQTT Publishing using HiveMQ
+### 2) MQTT Publishing messages using HiveMQ
 
-Before we can use MQTT, we first need to install the MQTT module for MicroPython. With this module, we can publish and subscribe to messages via a broker. Open Thonny and click on Tools >> Manage Packages. Then search for and install umqtt.simple (see [MQTT MicroPython](https://www.tomshardware.com/how-to/send-and-receive-data-raspberry-pi-pico-w-mqtt)).
+To send measurements, MQTT is chosen as it allows for PubSub (Publish and Subscribe) and basically makes it easier use for this kind of purpose. Before we can use MQTT, we first need to install the MQTT module for MicroPython. With this module, we can publish and subscribe to messages via a broker. Open Thonny and click on Tools >> Manage Packages. Then search for and install umqtt.simple (see [MQTT MicroPython](https://www.tomshardware.com/how-to/send-and-receive-data-raspberry-pi-pico-w-mqtt)). Any MQTT broker can be used, but for this example HiveMQ is chosen as it has a free test service. 
 
-See the MQTT_example programme, which values to an MQTT broker. In that example, a free broker (HiveMQ) is used as a test platform.    
+See the MQTT_example programme, which publishes values to an MQTT broker.   
 
 
 ### 3) Store data permanently on Pi Pico 

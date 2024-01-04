@@ -144,6 +144,8 @@ Whilst installing in Thonny IDE the simple MQTT package it had an error. The rea
 10) Raspberry Pi Pico W Temperature Data Logger - https://electrocredible.com/raspberry-pi-pico-w-data-logger-temperature-micropython/#google_vignette
 11) Plants and watering them - https://www.123planten.nl/verzorging/water-geven
 12) Battery check - https://github.com/TuriSc/RP2040-Battery-Check/tree/main
+13) RaspBerry PI Pico data sheet - https://datasheets.raspberrypi.com/pico/pico-datasheet.pdf
+
 
 
 

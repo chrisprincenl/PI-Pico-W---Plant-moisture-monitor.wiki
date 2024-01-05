@@ -104,7 +104,9 @@ See the **BatteryCheck_example** programme, which will flash the internal Pico l
 ### 5) Programming a button and external multi colour LED
 
 To calibrate the moisture sensor it requires a button press and an LED to show the device is ready to start calibrating and when it has finished calibrating. In this program a button is connected to the GPIO port and a Green/Red LED is connected to two other GPIO ports. 
-See the wiring section showing how the wiring is done. As reference the information from [Introduction to PI Pico](https://projects.raspberrypi.org/en/projects/introduction-to-the-pico/0) is used and requires a PICOZERO library to be imported into Thonny.
+See the wiring section showing how the wiring is done. As reference the information from [Introduction to PI Pico](https://projects.raspberrypi.org/en/projects/introduction-to-the-pico/0) is used. 
+
+Button press is best done using an interrupt handler (also called an ISR - Interrupt Service Request). See further explanation in reference section.
 
 Note that:
 

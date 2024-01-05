@@ -103,7 +103,7 @@ See the **BatteryCheck_example** programme, which will flash the internal Pico l
 ### 5) Programming a button and external multi colour LED
 
 To calibrate the moisture sensor it requires a button press and an LED to show the device is ready to start calibrating and when it has finished calibrating. In this program a button is connected to the GPIO port and a Green/Red LED is connected to two other GPIO ports. 
-See the wiring section showing how the wiring is done. 
+See the wiring section showing how the wiring is done. As reference the information from [Introduction to PI Pico](https://projects.raspberrypi.org/en/projects/introduction-to-the-pico/0) is used and requires a PICOZERO library to be imported into Thonny.
 
 Note that:
 
@@ -150,6 +150,7 @@ As described in [VSYS](https://forum.core-electronics.com.au/t/pico-w-measuring-
 11) Plants and watering them - https://www.123planten.nl/verzorging/water-geven
 12) Battery check - https://github.com/TuriSc/RP2040-Battery-Check/tree/main
 13) RaspBerry PI Pico data sheet - https://datasheets.raspberrypi.com/pico/pico-datasheet.pdf
+14) Button and LED connections - https://projects.raspberrypi.org/en/projects/introduction-to-the-pico/8
 
 
 

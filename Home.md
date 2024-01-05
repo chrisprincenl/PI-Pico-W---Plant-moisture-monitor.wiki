@@ -100,7 +100,22 @@ In case the Pi Pico is powered from battery, the device needs to figure out whet
 
 See the **BatteryCheck_example** programme, which will flash the internal Pico led and detect whether it is powered by battery. 
 
-### 5) Store measurements
+### 5) Programming a button and external multi colour LED
+
+To calibrate the moisture sensor it requires a button press and an LED to show the device is ready to start calibrating and when it has finished calibrating. In this program a button is connected to the GPIO port and a Green/Red LED is connected to two other GPIO ports. 
+See the wiring section showing how the wiring is done. 
+
+Note that:
+
+_LED connection_ -  the LED will require for each LED a 220K ohm resistor. This is to protect the LED as 3V is too high for an LED. 
+
+_Button connection_ - In this wiring the button is connected straight to the Pico GPIO port without resistors. On the internet there are articles suggesting additional resistors and so on - and the main reason is purely to protect the Pi - and that really means to protect you from changing the pin from an input to an output, and then writing the output to logic 1. This will effecively short-circuit the output to ground and has the potential to destroy the pin, the SoC, etc. In input mode, the pin has a very high input impedance and is susceptible to stray voltages changing it from 0 to 1 to 0, to random ,etc. so it's normal to bias the pin one way or the other. e.g. connect a resistor from the pin to the 3.3v line and it will read 1 until you push the botton (connected from pin to 0v) when it will read 0. But even then, you do not need any resistors as the SoC has them built in. (But very few people seem to like using them though!)
+
+Even if you don't want to use the built-in resistors, the 2 I2C pins have 1.8K resistors connecting them to +3.3 so make handy button inputs (button from pin to ground).
+
+  
+
+### 6) Store measurements
 
 To enable plant/soil moisture levels and determining whether the plant needs watering (or has been given too much water), the measurements need to be stored. As the PI Pico W has persistent storage, but is limited, this example programme reads measurements and will store them in JSON format. When the PI is powered up, it will then first read what it has available. If there isn't any data, it will create the data. Also it will manage the amount of data to ensure that the device doesn't get out of storage.
 

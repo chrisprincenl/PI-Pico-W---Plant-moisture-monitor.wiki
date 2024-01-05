@@ -64,6 +64,7 @@ Power breaker
 # Tools
 ## Thonny IDE
 https://thonny.org
+## Libraries used: Picozero and 
 
 # Setup and Install 
 ## 1) Preparations

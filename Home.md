@@ -107,7 +107,7 @@ See the wiring section showing how the wiring is done.
 
 Note that:
 
-_LED connection_ -  the LED will require for each LED a 220K ohm resistor. This is to protect the LED as 3V is too high for an LED. 
+_LED connection_ -  the LED will require for each LED a 220 Ohm resistor. This is to protect the LED as 3V is too high for an LED. 
 
 _Button connection_ - In this wiring the button is connected straight to the Pico GPIO port without resistors. On the internet there are articles suggesting additional resistors and so on - and the main reason is purely to protect the Pi - and that really means to protect you from changing the pin from an input to an output, and then writing the output to logic 1. This will effecively short-circuit the output to ground and has the potential to destroy the pin, the SoC, etc. In input mode, the pin has a very high input impedance and is susceptible to stray voltages changing it from 0 to 1 to 0, to random ,etc. so it's normal to bias the pin one way or the other. e.g. connect a resistor from the pin to the 3.3v line and it will read 1 until you push the botton (connected from pin to 0v) when it will read 0. But even then, you do not need any resistors as the SoC has them built in. (But very few people seem to like using them though!)
 

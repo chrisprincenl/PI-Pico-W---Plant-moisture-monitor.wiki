@@ -116,6 +116,8 @@ _LED connection_ -  the LED will require for each LED a 220 Ohm resistor. This i
 
 _Button connection_ - In this wiring the button is connected straight to the Pico GPIO port without resistors. On the internet there are articles suggesting additional resistors and so on - and the main reason is purely to protect the Pi - and that really means to protect you from changing the pin from an input to an output, and then writing the output to logic 1. This will effecively short-circuit the output to ground and has the potential to destroy the pin, the SoC, etc. In input mode, the pin has a very high input impedance and is susceptible to stray voltages changing it from 0 to 1 to 0, to random ,etc. so it's normal to bias the pin one way or the other. e.g. connect a resistor from the pin to the 3.3v line and it will read 1 until you push the botton (connected from pin to 0v) when it will read 0. But even then, you do not need any resistors as the SoC has them built in. 
 
+See the ButtonPressLEDs_example programme
+
 ### 6) Store measurements
 
 To enable plant/soil moisture levels and determining whether the plant needs watering (or has been given too much water), the measurements need to be stored. As the PI Pico W has persistent storage, but is limited, this example programme reads measurements and will store them in JSON format. When the PI is powered up, it will then first read what it has available. If there isn't any data, it will create the data. Also it will manage the amount of data to ensure that the device doesn't get out of storage.

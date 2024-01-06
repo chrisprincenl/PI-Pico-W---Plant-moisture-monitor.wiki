@@ -108,7 +108,7 @@ See the **BatteryCheck_example** programme, which will flash the internal Pico l
 To calibrate the moisture sensor it requires a button press and an LED to show the device is ready to start calibrating and when it has finished calibrating. In this program a button is connected to the GPIO port and a Green/Red LED is connected to two other GPIO ports. 
 See the wiring section showing how the wiring is done. 
 
-Button press is done using an interrupt handler (also called an ISR - Interrupt Service Request). See further explanation in reference section.
+Button press is done using an interrupt handler (also called an ISR - Interrupt Service Request). See further explanation in reference section. As interrupts can interrupt themselves and other problems can occur, it is important to follow strict rules for ISR as explained [ISR rules](https://docs.micropython.org/en/v1.15/reference/isr_rules.html)
 
 Note that:
 

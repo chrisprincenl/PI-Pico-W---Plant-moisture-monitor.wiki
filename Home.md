@@ -66,7 +66,7 @@ As mentioned in the [Pico datasheet](https://datasheets.raspberrypi.com/pico/pic
 # Tools
 ## Thonny IDE
 https://thonny.org
-## Libraries used: Picozero and 
+## Libraries used: 
 
 # Setup and Install 
 ## 1) Preparations
@@ -106,19 +106,15 @@ See the **BatteryCheck_example** programme, which will flash the internal Pico l
 ### 5) Programming a button and external multi colour LED
 
 To calibrate the moisture sensor it requires a button press and an LED to show the device is ready to start calibrating and when it has finished calibrating. In this program a button is connected to the GPIO port and a Green/Red LED is connected to two other GPIO ports. 
-See the wiring section showing how the wiring is done. As reference the information from [Introduction to PI Pico](https://projects.raspberrypi.org/en/projects/introduction-to-the-pico/0) is used. 
+See the wiring section showing how the wiring is done. 
 
-Button press is best done using an interrupt handler (also called an ISR - Interrupt Service Request). See further explanation in reference section.
+Button press is done using an interrupt handler (also called an ISR - Interrupt Service Request). See further explanation in reference section.
 
 Note that:
 
 _LED connection_ -  the LED will require for each LED a 220 Ohm resistor. This is to protect the LED as 3V is too high for an LED. 
 
-_Button connection_ - In this wiring the button is connected straight to the Pico GPIO port without resistors. On the internet there are articles suggesting additional resistors and so on - and the main reason is purely to protect the Pi - and that really means to protect you from changing the pin from an input to an output, and then writing the output to logic 1. This will effecively short-circuit the output to ground and has the potential to destroy the pin, the SoC, etc. In input mode, the pin has a very high input impedance and is susceptible to stray voltages changing it from 0 to 1 to 0, to random ,etc. so it's normal to bias the pin one way or the other. e.g. connect a resistor from the pin to the 3.3v line and it will read 1 until you push the botton (connected from pin to 0v) when it will read 0. But even then, you do not need any resistors as the SoC has them built in. (But very few people seem to like using them though!)
-
-Even if you don't want to use the built-in resistors, the 2 I2C pins have 1.8K resistors connecting them to +3.3 so make handy button inputs (button from pin to ground).
-
-  
+_Button connection_ - In this wiring the button is connected straight to the Pico GPIO port without resistors. On the internet there are articles suggesting additional resistors and so on - and the main reason is purely to protect the Pi - and that really means to protect you from changing the pin from an input to an output, and then writing the output to logic 1. This will effecively short-circuit the output to ground and has the potential to destroy the pin, the SoC, etc. In input mode, the pin has a very high input impedance and is susceptible to stray voltages changing it from 0 to 1 to 0, to random ,etc. so it's normal to bias the pin one way or the other. e.g. connect a resistor from the pin to the 3.3v line and it will read 1 until you push the botton (connected from pin to 0v) when it will read 0. But even then, you do not need any resistors as the SoC has them built in. 
 
 ### 6) Store measurements
 

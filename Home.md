@@ -156,6 +156,8 @@ As described in [VSYS](https://forum.core-electronics.com.au/t/pico-w-measuring-
 14) Button and LED connections - https://projects.raspberrypi.org/en/projects/introduction-to-the-pico/8
 14) ISR for button press - https://electrocredible.com/raspberry-pi-pico-external-interrupts-button-micropython/
 15) Pumps - https://thepihut.com/products/peristaltic-liquid-pump-with-silicone-tubing-5v-to-6v-dc-power
+16) RTC - https://github.com/LutzEmbeddedTec/Pico_w_RTC
+
 
 
 

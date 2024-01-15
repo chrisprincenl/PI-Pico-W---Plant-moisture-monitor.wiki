@@ -66,7 +66,7 @@ As mentioned in the [Pico datasheet](https://datasheets.raspberrypi.com/pico/pic
 # Tools
 ## Thonny IDE
 https://thonny.org
-## Libraries used: 
+## Libraries used: datetime.py (micropython)
 
 # Setup and Install 
 ## 1) Preparations

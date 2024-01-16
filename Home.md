@@ -57,7 +57,7 @@ Power breaker
 [Adafruit](https://learn.adafruit.com/adafruit-tpl5110-power-timer-breakout?view=all)
 
 ## Wiring
-![image](https://github.com/chrisprincenl/PI-Pico-W---Plant-moisture-monitor/assets/79904398/bb3b4a9e-e97a-4240-a2ce-8fdb538e0f9a)
+![IMG_1072](https://github.com/chrisprincenl/PI-Pico-W---Plant-moisture-monitor/assets/79904398/c000209c-3c70-48d6-926e-07f8c68e6df5)
 
 
 ## Schottky diode battery connection

@@ -74,11 +74,16 @@ datetime.py (micropython)
 
 # Setup and Install 
 ## 1) Preparations
-Install Thonny on your laptop and use a usb cable to connect to the Raspberry Pi Pico W. Make sure the cable is a data cable as there are many cables around that are only used for powering / charging battery packs which do not have the data wires in its usb cable.
+Install Thonny on your laptop and use a usb cable to connect to the Raspberry Pi Pico W. Make sure the cable is a **data cable** as there are many cables around that are only used for powering / charging battery packs which do not have the data wires in its usb cable.
+For this project the Raspberry PI Pico W is programmed with the MicroPython language
   
 ## 2) Wiring
+See the picture in the wiring section.
 * Connect the sensor to the Pico
 * Connect the Pico to the laptop and start Thonny
+* Connect a two color led with resistors
+* Connect a button 
+* (optional) Connect a three 1.5v battery pack with a Schottky diode  
 
 ## 3) Coding 
 ### 1) First test the sensor and calibrate 
@@ -88,7 +93,9 @@ To read the sensor and to determine the percentage of the soil moisture, this ex
 See the **MoistureSensor example** programme 
 
 
-### 2) MQTT Publishing messages using HiveMQ
+### 2) MQTT Publishing messages using EMQX 
+
+Note that in this test EMQX is used, but there are also other free test brokers like HiveMQ
 
 To send measurements, MQTT is chosen as it allows for PubSub (Publish and Subscribe) and basically makes it easier use for this kind of purpose. Before we can use MQTT, we first need to install the MQTT module for MicroPython. With this module, we can publish and subscribe to messages via a broker. Open Thonny and click on Tools >> Manage Packages. Then search for and install umqtt.simple (see [MQTT MicroPython](https://www.tomshardware.com/how-to/send-and-receive-data-raspberry-pi-pico-w-mqtt)). Any MQTT broker can be used, but for this example HiveMQ is chosen as it has a free test service. 
 

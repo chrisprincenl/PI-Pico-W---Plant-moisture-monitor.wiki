@@ -67,10 +67,12 @@ As mentioned in the [Pico datasheet](https://datasheets.raspberrypi.com/pico/pic
 # Tools
 
 * Thonny IDE
-https://thonny.org
-* Libraries used: 
-datetime.py (micropython)
-* IOS App called IoT MQTT Panel 
+  * https://thonny.org
+* Libraries used:
+  * datetime.py (micropython)
+  * umqtt.simple
+* iPhone IOS App
+  * IoT MQTT Panel 
 
 # Setup and Install 
 ## 1) Preparations
@@ -99,7 +101,7 @@ Note that in this test EMQX is used, but there are also other free test brokers 
 
 To send measurements, MQTT is chosen as it allows for PubSub (Publish and Subscribe) and basically makes it easier use for this kind of purpose. Before we can use MQTT, we first need to install the MQTT module for MicroPython. With this module, we can publish and subscribe to messages via a broker. Open Thonny and click on Tools >> Manage Packages. Then search for and install umqtt.simple (see [MQTT MicroPython](https://www.tomshardware.com/how-to/send-and-receive-data-raspberry-pi-pico-w-mqtt)). Any MQTT broker can be used, but for this example HiveMQ is chosen as it has a free test service. 
 
-Install and start the IoT MQTT Panel app and configure to receive the JSON message. In the instructions of that app (link: [instructions](https://blog.snrlab.in/iot/iot-mqtt-panel-user-guide/) ) it explains the parsing of the JSON Data using simple JsonPath (more info in [JSON Path](https://github.com/json-path/JsonPath)).  
+Install and start the IoT MQTT Panel app on the phone (or any other MQTT app on the laptop like MQTT Explorer) and configure to receive the JSON message. In the instructions of that app (link: [instructions](https://blog.snrlab.in/iot/iot-mqtt-panel-user-guide/) ) it explains the parsing of the JSON Data using simple JsonPath (more info in [JSON Path](https://github.com/json-path/JsonPath)).  
 
 See the **MQTT_example** programme, which publishes values to an MQTT broker.   
 
@@ -148,8 +150,11 @@ Info: Logic, determine whether summer or winter, then determine last time it was
 # Trouble shooting
 * **umqtt.simple install fails** - 
 Whilst installing in Thonny IDE the simple MQTT package it had an error. The reason was that the Thonny application on the laptop was an old version. Upgrading Thonny to the latest version fixed the problem. 
-* M**easuring battery level VSYS not working** when network module is imported - 
+* **Measuring battery level VSYS not working** when network module is imported - 
 As described in [VSYS](https://forum.core-electronics.com.au/t/pico-w-measuring-vsys/15158) there is a problem using ADC(3) / GPIO29 to read VSYS on the Pico W and still have WiFi working. The resolution is to check VSYS before importing the network library. The pin definitions must be reset when the library loads. This works ok. ps Also see [USBcharging Pico W](https://forums.pimoroni.com/t/pico-w-not-reading-gpio24/20510/4)
+* **Internal LED does not switch on or off** - The pins wiring to the Pi Pico W are different than the standard Pi Pico. Hence different code is required. Search for led=machine.Pin("LED", machine.Pin.OUT), led.on() and led.off().
+* **MQTT JSON message could not be parsed** on iPhone app IoT MQTT Panel - Two problems, first the message that was sent was a dictionary object and needed to be converted to a JSON string. The function for this is json.dumps(). The second problem was the parsing the JSON message in the app. Finally using in JsonPath for subscribe the following string: $.MoistPerc it worked and the app recognised the value.
+* **Determining Battery level** - UNRESOLVED - Currently not worked out how to code the battery level. Coding whether the PI Pico is powered by usb or battery is possible, but unclear how to then code the battery level. Any suggestions?      
 
 
 # References

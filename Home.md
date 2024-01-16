@@ -97,8 +97,9 @@ See the **MoistureSensor example** programme
 
 ### 2) WiFi connection 
 
-The coding to enable the Pi Pico W Wifi and connect to a router using WPS means that the Raspberry PI can be connected without the need for entering a password or hardcode in the software. 
+The coding to enable the Pi Pico W Wifi and then sync the Real time clock sync over WiFi. Connect to a wifi router using WPS means that the Raspberry PI can be connected without the need for entering a password or hardcode in the software. 
 The WPS function (WIFI Protected Setup) on a router is only active for around 2 minutes. Hence it will need to be activated simultaneously with booting the raspberry.  
+Info on the RTC in this link [Youtube video on RTC vie WiFi ](https://www.youtube.com/watch?v=fItvY5JIvo8)
 
 Not supported - See https://forums.raspberrypi.com/viewtopic.php?t=345301 
 

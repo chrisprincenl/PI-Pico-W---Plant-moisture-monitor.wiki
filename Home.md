@@ -67,6 +67,7 @@ As mentioned in the [Pico datasheet](https://datasheets.raspberrypi.com/pico/pic
 ## Thonny IDE
 https://thonny.org
 ## Libraries used: datetime.py (micropython)
+## IOS App called IoT MQTT Panel 
 
 # Setup and Install 
 ## 1) Preparations
@@ -87,6 +88,8 @@ See the **MoistureSensor example** programme
 ### 2) MQTT Publishing messages using HiveMQ
 
 To send measurements, MQTT is chosen as it allows for PubSub (Publish and Subscribe) and basically makes it easier use for this kind of purpose. Before we can use MQTT, we first need to install the MQTT module for MicroPython. With this module, we can publish and subscribe to messages via a broker. Open Thonny and click on Tools >> Manage Packages. Then search for and install umqtt.simple (see [MQTT MicroPython](https://www.tomshardware.com/how-to/send-and-receive-data-raspberry-pi-pico-w-mqtt)). Any MQTT broker can be used, but for this example HiveMQ is chosen as it has a free test service. 
+
+Install and start the IoT MQTT Panel app and configure to receive the JSON message. In the instructions of that app (link: [instructions](https://blog.snrlab.in/iot/iot-mqtt-panel-user-guide/) ) it explains the parsing of the JSON Data using simple JsonPath (more info in [JSON Path](https://github.com/json-path/JsonPath)).  
 
 See the **MQTT_example** programme, which publishes values to an MQTT broker.   
 

@@ -59,15 +59,18 @@ Power breaker
 ## Wiring
 ![image](https://github.com/chrisprincenl/PI-Pico-W---Plant-moisture-monitor/assets/79904398/bb3b4a9e-e97a-4240-a2ce-8fdb538e0f9a)
 
+
 ## Schottky diode battery connection
 
 As mentioned in the [Pico datasheet](https://datasheets.raspberrypi.com/pico/pico-datasheet.pdf) section 4.6 it is possible to connect both usb power and battery power, but you need to add an schottky diode inbetween battery and VSYS.
 
 # Tools
-## Thonny IDE
+
+* Thonny IDE
 https://thonny.org
-## Libraries used: datetime.py (micropython)
-## IOS App called IoT MQTT Panel 
+* Libraries used: 
+datetime.py (micropython)
+* IOS App called IoT MQTT Panel 
 
 # Setup and Install 
 ## 1) Preparations

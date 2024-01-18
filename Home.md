@@ -44,6 +44,8 @@ Insert it in to the soil around the plant.
 This module includes an on-board voltage regulator which gives it an operating voltage range of 3.3 ~ 5.5V. It is
 perfect for low-voltage MCUs, both 3.3V and 5V. For compatibility with a Raspberry Pi it will need the PI Pico ADC converter.
 
+To be experimented- when you create a sillicone cast, you can fill the top with epoxy to make the sensor waterproof 
+
 (https://www.dfrobot.com/product-1385.html)
 Capacitive Soil Moisture Sensor (https://www.dfrobot.com/product-1385.html)
 Specification

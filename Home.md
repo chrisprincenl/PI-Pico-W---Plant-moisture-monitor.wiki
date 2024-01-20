@@ -105,6 +105,8 @@ Info on the RTC in this link [Youtube video on RTC vie WiFi ](https://www.youtub
 
 Not supported - See https://forums.raspberrypi.com/viewtopic.php?t=345301 
 
+To be researched is Wifi simple connect (DDP). It es exlained for ESP c3 board and works that a phone connects its wifi to the device and then exchanges credentials that are written to file for a next reboot.
+
 ### 2) MQTT Publishing messages using EMQX 
 
 Note that in this test EMQX is used, but there are also other free test brokers like HiveMQ

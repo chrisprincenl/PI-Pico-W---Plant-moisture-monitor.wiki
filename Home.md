@@ -71,7 +71,7 @@ As mentioned in the [Pico datasheet](https://datasheets.raspberrypi.com/pico/pic
 * Thonny IDE
   * https://thonny.org
 * Libraries used:
-  * datetime.py (micropython)
+  * datetime (micropython)
   * umqtt.simple
 * iPhone IOS App
   * IoT MQTT Panel 

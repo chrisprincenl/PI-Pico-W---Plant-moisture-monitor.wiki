@@ -167,6 +167,7 @@ As described in [VSYS](https://forum.core-electronics.com.au/t/pico-w-measuring-
 * **Internal LED does not switch on or off** - The pins wiring to the Pi Pico W are different than the standard Pi Pico. Hence different code is required. Search for led=machine.Pin("LED", machine.Pin.OUT), led.on() and led.off().
 * **MQTT JSON message could not be parsed** on iPhone app IoT MQTT Panel - Two problems, first the message that was sent was a dictionary object and needed to be converted to a JSON string. The function for this is json.dumps(). The second problem was the parsing the JSON message in the app. Finally using in JsonPath for subscribe the following string: $.MoistPerc it worked and the app recognised the value.
 * **Determining Battery level** - UNRESOLVED - Currently not worked out how to code the battery level. Coding whether the PI Pico is powered by usb or battery is possible, but unclear how to then code the battery level. Any suggestions?      
+* Pi pico error - a full reset to factory resolved the problem. https://electrocredible.com/how-to-reset-raspberry-pi-pico-w/
 
 
 # References

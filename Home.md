@@ -188,6 +188,7 @@ As described in [VSYS](https://forum.core-electronics.com.au/t/pico-w-measuring-
 14) ISR for button press - https://electrocredible.com/raspberry-pi-pico-external-interrupts-button-micropython/
 15) Pumps - https://thepihut.com/products/peristaltic-liquid-pump-with-silicone-tubing-5v-to-6v-dc-power
 16) RTC - https://github.com/LutzEmbeddedTec/Pico_w_RTC
+17) URL Encode - https://www.w3schools.com/tags/ref_urlencode.asp
 
 
 
